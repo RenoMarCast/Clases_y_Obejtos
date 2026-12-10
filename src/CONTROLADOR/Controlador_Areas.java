@@ -26,30 +26,30 @@ public class Controlador_Areas {
                 case "Area del circulo": {
                     double radio = VistaArea.leerDoubleRango("Ingresa el radio", 0.1, 100000);
                     Circulo c = new Circulo(radio);
-                    Vista.imprimirDatos("Radio: " + c.getRadio()
+                    VistaArea.imprimirDatos("Radio: " + c.getRadio()
                             + "\nÁrea del círculo: " + String.format("%.2f", calculadora.calcularArea(c)));
                     break;
                 }
                 case "Area del cuadrado": {
-                    double lado = Vista.leerDoubleRango("Ingresa el lado", 0.1, 100000);
+                    double lado = VistaArea.leerDoubleRango("Ingresa el lado", 0.1, 100000);
                     Cuadrado cu = new Cuadrado(lado);
-                    Vista.imprimirDatos("Lado: " + cu.getLado()
+                    VistaArea.imprimirDatos("Lado: " + cu.getLado()
                             + "\nÁrea del cuadrado: " + String.format("%.2f", calculadora.calcularArea(cu)));
                     break;
                 }
                 case "Area del triangulo": {
-                    double base = Vista.leerDoubleRango("Ingresa la base", 0.1, 100000);
-                    double altura = Vista.leerDoubleRango("Ingresa la altura", 0.1, 100000);
+                    double base = VistaArea.leerDoubleRango("Ingresa la base", 0.1, 100000);
+                    double altura = VistaArea.leerDoubleRango("Ingresa la altura", 0.1, 100000);
                     Triangulo t = new Triangulo(base, altura);
-                    Vista.imprimirDatos("Base: " + t.getBase() + "\nAltura: " + t.getAltura()
+                    VistaArea.imprimirDatos("Base: " + t.getBase() + "\nAltura: " + t.getAltura()
                             + "\nÁrea del triángulo: " + String.format("%.2f", calculadora.calcularArea(t)));
                     break;
                 }
                 case "Salir":
-                    Vista.imprimirDatos("Programa terminado.");
+                    VistaArea.imprimirDatos("Programa terminado.");
                     break;
                 default:
-                    Vista.imprimeError("Opción no válida.");
+                    VistaArea.imprimeError("Opción no válida.");
             }
         } while (!opcion.equals("Salir"));
     }
